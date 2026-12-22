@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Соберите первый сайт в браузере. Научитесь давать агенту контекст и оценивать визуальные решения до полной вёрстки.">
+  <meta name="theme-color" content="#111019">
+  <title>От брифа к прототипу — Бриф / Релиз</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="course.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="topbar">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+      <nav class="head-links" aria-label="Основная навигация">
+        <a href="index.html#program">Программа</a>
+        <a href="index.html#project">Проект</a>
+      </nav>
+      <a class="head-action" href="week-1.html#lesson-1">К урокам <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="content">
+  <section class="wrap week-hero">
+    <a class="back-link" href="index.html#program"><span aria-hidden="true">←</span> Вся программа</a>
+    <p class="eyebrow"><span aria-hidden="true"></span> Неделя 01 / 04</p>
+    <h1>От брифа к прототипу</h1>
+    <p class="hero-lead">Соберите первый сайт в браузере. Научитесь давать агенту контекст и оценивать визуальные решения до полной вёрстки.</p>
+    <nav class="week-tabs" aria-label="Недели курса"><a href="week-1.html" aria-current="page">Неделя 1</a><a href="week-2.html">Неделя 2</a><a href="week-3.html">Неделя 3</a><a href="week-4.html">Неделя 4</a></nav>
+  </section>
+  <div class="wrap lesson-layout">
+    <aside class="lesson-sidebar">
+      <nav aria-label="Уроки недели">
+        <h2>Уроки недели</h2>
+        <ol><li><a href="#lesson-1">Разобрать бриф и выбрать действие</a></li><li><a href="#lesson-2">Подготовить репозиторий и агента</a></li><li><a href="#lesson-3">Сгенерировать три дизайн-концепции</a></li><li><a href="#lesson-4">Довести макет до адаптивного сайта</a></li></ol>
+      </nav>
+    </aside>
+    <section class="lesson-flow" aria-label="Материалы недели">
+      <article class="lesson" id="lesson-1" aria-labelledby="title-1">
+      <p class="lesson-meta">Урок 01 <span aria-hidden="true">/</span> 40 мин</p>
+      <h2 id="title-1">Разобрать бриф и выбрать действие</h2>
+      <p>Учебный проект — сайт вымышленной керамической мастерской «Глина». Она проводит двухчасовой мастер-класс для новичков. Посетитель приходит по ссылке из соцсетей, хочет понять, что входит в занятие, и оставить заявку. Дату согласует администратор. Оплаты и личного кабинета в первой версии нет.</p>
+      <p>Вынесите в бриф цель, аудиторию, основное действие и материалы. Отдельно запишите, чего вы пока не знаете. Например, цену и вместимость группы нужно уточнить у владельца, иначе агент легко придумает детали. До согласования подставьте явно помеченные учебные данные.</p>
+      <p>Превратите бриф в порядок блоков. Первый экран отвечает, что предлагается и кому. Следом идут содержание занятия, условия, ответы на вопросы и форма. Для каждого блока запишите вопрос посетителя, на который тот отвечает.</p>
+      
+      <div class="snippet">
+    <div class="snippet-head"><strong>Промпт для агента</strong><button class="copy" type="button" data-copy hidden>Копировать</button></div>
+    <pre tabindex="0"><code>Из брифа составь brief.md. Разделы: цель, аудитория, основное действие, подтверждённые факты, вопросы заказчику и ограничения первой версии. Предложи порядок блоков и объясни роль каждого. Помечай допущения. Код пока не меняй.</code></pre>
+    <span class="copy-status" role="status"></span>
+  </div>
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Напишите brief.md и придумайте три вопроса, которые влияют на экран или форму.</p>
+        <h3>Самопроверка</h3><p>Другой человек по брифу может назвать аудиторию, одно целевое действие и границы первой версии.</p>
+      </div>
+      <button class="button completion" data-complete="1.1" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-2" aria-labelledby="title-2">
+      <p class="lesson-meta">Урок 02 <span aria-hidden="true">/</span> 45 мин</p>
+      <h2 id="title-2">Подготовить репозиторий и агента</h2>
+      <p>Начните с Git-репозитория и трёх файлов. В README.md храните команды запуска и описание проекта, в brief.md — требования, в AGENTS.md — постоянные инструкции для Codex. Для первой версии хватит HTML, CSS и небольшого JavaScript. Это позволяет открыть результат сразу и упрощает публикацию на Pages.</p>
+      <p>В AGENTS.md укажите, где лежат исходники, какую команду использовать для предпросмотра, какие данные нельзя коммитить и как проверять правки. Повторяемую процедуру, например ревизию адаптива, можно позже оформить как skill. Заводите инструкцию, когда есть проверенный порядок действий и повторяющаяся задача.</p>
+      <p>Перед правками попросите агента назвать затрагиваемые файлы. После работы просмотрите git diff и откройте результат. Сделайте отдельный коммит, когда изменение можно объяснить одним предложением.</p>
+      <div class="snippet">
+    <div class="snippet-head"><strong>Начало работы в новой папке проекта</strong><button class="copy" type="button" data-copy hidden>Копировать</button></div>
+    <pre tabindex="0"><code>git init -b main
+python -m http.server 8000
+# После проверки, в другом терминале
+git status
+git add index.html styles.css README.md AGENTS.md brief.md
+git diff --cached
+git commit -m &quot;Add first workshop prototype&quot;</code></pre>
+    <span class="copy-status" role="status"></span>
+  </div>
+      
+      <ul class="references"><li><a href="https://developers.openai.com/codex/guides/agents-md">Руководство Codex по AGENTS.md <span aria-hidden="true">↗</span></a></li></ul>
+      <div class="practice">
+        <h3>Практика</h3><p>Откройте проект в Codex, запустите предпросмотр по адресу http://localhost:8000 и зафиксируйте первую работающую версию.</p>
+        <h3>Самопроверка</h3><p>По README можно повторить запуск. В коммит попали только нужные файлы.</p>
+      </div>
+      <button class="button completion" data-complete="1.2" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-3" aria-labelledby="title-3">
+      <p class="lesson-meta">Урок 03 <span aria-hidden="true">/</span> 60 мин</p>
+      <h2 id="title-3">Сгенерировать три дизайн-концепции</h2>
+      <p>Сначала сравните три варианта одного экрана на одинаковом контенте. Для «Глины» попробуйте галерейную концепцию с крупной фотографией, тёплую редакционную с акцентом на заголовке и минималистичную с карточкой занятия. Добавьте к каждому варианту мобильный вид.</p>
+      <p>По референсам фиксируйте конкретные приёмы: размер заголовка относительно текста, расположение фотографии, ритм отступов, площадь акцента. Для первой версии достаточно пяти решений: пара шрифтов, палитра, сетка, радиус и подход к фото.</p>
+      <p>Проведите короткое сравнение. Какой вариант быстрее объясняет предложение? Где проще заметить действие? Для какого хватит реальных фото? Выбор запишите в design.md с двумя аргументами, связанными с брифом.</p>
+      
+      <div class="snippet">
+    <div class="snippet-head"><strong>Промпт для агента</strong><button class="copy" type="button" data-copy hidden>Копировать</button></div>
+    <pre tabindex="0"><code>По brief.md сделай три отдельные HTML-страницы первого экрана. Контент и кнопка одинаковые. Отличия — композиция, типографика, цвет и работа с фото. Проверь 390 и 1440 px. Для каждой концепции кратко опиши, в каких условиях она подходит.</code></pre>
+    <span class="copy-status" role="status"></span>
+  </div>
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Покажите три версии одному человеку без пояснений. Попросите за пять секунд назвать предложение и следующее действие.</p>
+        <h3>Самопроверка</h3><p>В design.md есть выбранная концепция, два аргумента и скриншоты на двух ширинах.</p>
+      </div>
+      <button class="button completion" data-complete="1.3" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-4" aria-labelledby="title-4">
+      <p class="lesson-meta">Урок 04 <span aria-hidden="true">/</span> 75 мин</p>
+      <h2 id="title-4">Довести макет до адаптивного сайта</h2>
+      <p>Перенесите решения выбранной концепции в CSS-переменные. Например, заведите переменные для фона, текста, акцента и базовых отступов. Соберите остальные блоки, повторяя сетку и размеры. Проверьте длинный заголовок и реальные пропорции фотографий до полировки.</p>
+      <p>Ревизию начните с иерархии. Оцените, что видно первым и где заканчивается одна мысль. Затем проверьте читаемость, интервалы, контраст, клавиатуру и видимый фокус. После этого добавьте одну короткую анимацию, например переход состояния кнопки. Уважайте prefers-reduced-motion.</p>
+      <p>Просите агента исправлять одну группу проблем за раз. Формулировка «на 390 px форма выходит за экран, потому что поля стоят в две колонки» полезнее запроса «улучши адаптив».</p>
+      
+      
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Соберите все блоки и проверьте ширины 360, 768 и 1440 px. Пройдите страницу Tab и проверьте якорь формы.</p>
+        <h3>Самопроверка</h3><p>Нет горизонтальной прокрутки. Читаются условия и CTA. К форме можно перейти мышью и клавиатурой.</p>
+      </div>
+      <button class="button completion" data-complete="1.4" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+      <div class="week-end">
+        <h2>Результат недели</h2><p>Адаптивный прототип мастерской и зафиксированная дизайн-концепция.</p>
+        <a class="button primary" href="week-2.html">Следующая неделя <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+    <small>Самостоятельный практикум по созданию сайтов с ИИ</small>
+  </footer>
+</body>
+</html>

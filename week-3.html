@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Поднимите статическую версию на GitHub Pages. Разберите, когда выбрать Vercel или собственный сервер и как откатить публикацию.">
+  <meta name="theme-color" content="#111019">
+  <title>Публикация — Бриф / Релиз</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="course.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="topbar">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+      <nav class="head-links" aria-label="Основная навигация">
+        <a href="index.html#program">Программа</a>
+        <a href="index.html#project">Проект</a>
+      </nav>
+      <a class="head-action" href="week-1.html#lesson-1">К урокам <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="content">
+  <section class="wrap week-hero">
+    <a class="back-link" href="index.html#program"><span aria-hidden="true">←</span> Вся программа</a>
+    <p class="eyebrow"><span aria-hidden="true"></span> Неделя 03 / 04</p>
+    <h1>Публикация</h1>
+    <p class="hero-lead">Поднимите статическую версию на GitHub Pages. Разберите, когда выбрать Vercel или собственный сервер и как откатить публикацию.</p>
+    <nav class="week-tabs" aria-label="Недели курса"><a href="week-1.html">Неделя 1</a><a href="week-2.html">Неделя 2</a><a href="week-3.html" aria-current="page">Неделя 3</a><a href="week-4.html">Неделя 4</a></nav>
+  </section>
+  <div class="wrap lesson-layout">
+    <aside class="lesson-sidebar">
+      <nav aria-label="Уроки недели">
+        <h2>Уроки недели</h2>
+        <ol><li><a href="#lesson-1">Подготовить выпуск в GitHub</a></li><li><a href="#lesson-2">Опубликовать статическую версию на Pages</a></li><li><a href="#lesson-3">Разобрать Vercel и свой сервер</a></li><li><a href="#lesson-4">Проверить выпуск и отрепетировать откат</a></li></ol>
+      </nav>
+    </aside>
+    <section class="lesson-flow" aria-label="Материалы недели">
+      <article class="lesson" id="lesson-1" aria-labelledby="title-1">
+      <p class="lesson-meta">Урок 09 <span aria-hidden="true">/</span> 40 мин</p>
+      <h2 id="title-1">Подготовить выпуск в GitHub</h2>
+      <p>Создайте отдельный репозиторий на GitHub. Проверьте список отправляемых файлов. Исключите .env, локальные базы и ненужные черновики. В README перечислите команду запуска, расположение конфигурации и отличия учебного демо от работающего сервиса.</p>
+      <p>Относительные ссылки вроде ./styles.css работают и в корне, и по адресу /имя-репозитория/. Ссылка /styles.css ведёт в корень домена. Эта разница часто ломает оформление после первой публикации.</p>
+      <p>Выпускайте из main после проверки. Для более сложных изменений работайте в коротких ветках, чтобы можно было сравнить изменения и отдельно открыть предпросмотр.</p>
+      <div class="snippet">
+    <div class="snippet-head"><strong>Отправка в заранее созданный пустой репозиторий</strong><button class="copy" type="button" data-copy hidden>Копировать</button></div>
+    <pre tabindex="0"><code>git remote add origin https://github.com/OWNER/REPOSITORY.git
+git push -u origin main</code></pre>
+    <span class="copy-status" role="status"></span>
+  </div>
+      
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Загрузите проект, затем откройте корень репозитория в браузере и просмотрите содержимое последнего коммита.</p>
+        <h3>Самопроверка</h3><p>В корне есть index.html. В коммите отсутствуют .env и локальные данные.</p>
+      </div>
+      <button class="button completion" data-complete="3.1" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-2" aria-labelledby="title-2">
+      <p class="lesson-meta">Урок 10 <span aria-hidden="true">/</span> 45 мин</p>
+      <h2 id="title-2">Опубликовать статическую версию на Pages</h2>
+      <p>В GitHub откройте Settings → Pages. В Build and deployment выберите Deploy from a branch, ветку main и /(root). Сохраните настройки. Когда сборка завершится, GitHub покажет ссылку на сайт. Добавьте пустой .nojekyll, если нужно публиковать файлы без обработки Jekyll.</p>
+      <p>Откройте публичную ссылку в приватном окне. Проверьте CSS и картинки, якорь контактов и поведение формы. Если API не развёрнут, подпишите форму как демонстрационную и показывайте сообщение о локальной проверке вместо подтверждения отправки.</p>
+      <p>При 404 сначала проверьте адрес из Settings → Pages, выбранную ветку и расположение index.html. Если разметка есть, а стилей нет, найдите ошибочный запрос через вкладку Network.</p>
+      
+      
+      <ul class="references"><li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">Документация GitHub Pages <span aria-hidden="true">↗</span></a></li></ul>
+      <div class="practice">
+        <h3>Практика</h3><p>Опубликуйте проект и проверьте ссылку с телефона через мобильную сеть.</p>
+        <h3>Самопроверка</h3><p>Сайт открывается без GitHub-сессии. Стили и изображения загружаются, форма обозначена корректно.</p>
+      </div>
+      <button class="button completion" data-complete="3.2" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-3" aria-labelledby="title-3">
+      <p class="lesson-meta">Урок 11 <span aria-hidden="true">/</span> 55 мин</p>
+      <h2 id="title-3">Разобрать Vercel и свой сервер</h2>
+      <p>Vercel умеет привязать Git-репозиторий и делать предпросмотры для изменений. Импортируйте тот же репозиторий, проверьте корневую папку и параметры сборки. Для обычной статики пропустите сборку. Используйте URL предварительного выпуска для проверки и смёрджите проверенные правки в производственную ветку.</p>
+      <p>Когда нужны собственные контейнеры с базой и API, выбирайте сервер или управляемые сервисы. На VPS поставьте перед контейнерами HTTPS reverse proxy. Публично доступны сайт и разрешённые маршруты API. Postgres остаётся в приватной сети. Данные и конфигурацию копируйте отдельно от контейнеров.</p>
+      <p>Привяжите релиз к коммиту или тегу. Для отката храните ссылку на предыдущий статический выпуск или предыдущий образ. Если меняли схему базы, отдельно проверьте, сможет ли старая версия приложения работать с ней.</p>
+      
+      
+      <ul class="references"><li><a href="https://vercel.com/docs/git">Развёртывание Git-проектов в Vercel <span aria-hidden="true">↗</span></a></li></ul>
+      <div class="practice">
+        <h3>Практика</h3><p>Для тренировки сделайте предпросмотр в Vercel либо нарисуйте схему размещения site, API, CMS и БД на сервере. Зафиксируйте команды и ответственного за обновление.</p>
+        <h3>Самопроверка</h3><p>Для каждого компонента известны адрес, конфигурация и способ отката. На втором хостинге можно ограничиться предпросмотром.</p>
+      </div>
+      <button class="button completion" data-complete="3.3" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-4" aria-labelledby="title-4">
+      <p class="lesson-meta">Урок 12 <span aria-hidden="true">/</span> 40 мин</p>
+      <h2 id="title-4">Проверить выпуск и отрепетировать откат</h2>
+      <p>Сверьте опубликованное и локальное состояние. Откройте ссылку, пройдите страницу мышью и клавиатурой, проверьте телефон в портретной ориентации. Если API опубликован, отправьте тестовую заявку из реального домена и проверьте запись и доставку.</p>
+      <p>В отдельной ветке или окружении предпросмотра выпустите безвредное изменение, например уточните подпись кнопки. Затем отмените его отдельным коммитом через git revert. Такой способ сохраняет историю и подходит, когда опубликованный коммит уже видят другие люди.</p>
+      <p>Запишите в release.md URL сайта, коммит, дату проверки, проверенные сценарии и открытые вопросы. При следующем выпуске обновите этот файл.</p>
+      
+      
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Сделайте пробный выпуск, проверьте его и выполните обратное изменение в предпросмотре.</p>
+        <h3>Самопроверка</h3><p>По release.md другой человек может открыть текущий результат и повторить основные проверки.</p>
+      </div>
+      <button class="button completion" data-complete="3.4" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+      <div class="week-end">
+        <h2>Результат недели</h2><p>Публичная ссылка на демо, чек-лист выпуска и понятный способ отката.</p>
+        <a class="button primary" href="week-4.html">Следующая неделя <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+    <small>Самостоятельный практикум по созданию сайтов с ИИ</small>
+  </footer>
+</body>
+</html>

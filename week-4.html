@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Подготовьте сайт к передаче. Проверьте метаданные, скорость, аналитику и зависимости.">
+  <meta name="theme-color" content="#111019">
+  <title>Доработка и сдача — Бриф / Релиз</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="course.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="topbar">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+      <nav class="head-links" aria-label="Основная навигация">
+        <a href="index.html#program">Программа</a>
+        <a href="index.html#project">Проект</a>
+      </nav>
+      <a class="head-action" href="week-1.html#lesson-1">К урокам <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="content">
+  <section class="wrap week-hero">
+    <a class="back-link" href="index.html#program"><span aria-hidden="true">←</span> Вся программа</a>
+    <p class="eyebrow"><span aria-hidden="true"></span> Неделя 04 / 04</p>
+    <h1>Доработка и сдача</h1>
+    <p class="hero-lead">Подготовьте сайт к передаче. Проверьте метаданные, скорость, аналитику и зависимости.</p>
+    <nav class="week-tabs" aria-label="Недели курса"><a href="week-1.html">Неделя 1</a><a href="week-2.html">Неделя 2</a><a href="week-3.html">Неделя 3</a><a href="week-4.html" aria-current="page">Неделя 4</a></nav>
+  </section>
+  <div class="wrap lesson-layout">
+    <aside class="lesson-sidebar">
+      <nav aria-label="Уроки недели">
+        <h2>Уроки недели</h2>
+        <ol><li><a href="#lesson-1">Домен и метаданные</a></li><li><a href="#lesson-2">Ускорить загрузку и проверить доступность</a></li><li><a href="#lesson-3">Добавить событие и оценить библиотеку</a></li><li><a href="#lesson-4">Собрать итоговый кейс и передать проект</a></li></ol>
+      </nav>
+    </aside>
+    <section class="lesson-flow" aria-label="Материалы недели">
+      <article class="lesson" id="lesson-1" aria-labelledby="title-1">
+      <p class="lesson-meta">Урок 13 <span aria-hidden="true">/</span> 45 мин</p>
+      <h2 id="title-1">Домен и метаданные</h2>
+      <p>Составьте понятный title и description. В title используйте название услуги и площадки, а description сократите до конкретной пользы. Проверьте h1, семантические заголовки разделов и описания информативных изображений. Для карточек ссылок задайте Open Graph с абсолютным URL изображения.</p>
+      <p>Если у вас есть домен, добавьте его в Settings → Pages, настройте DNS согласно инструкции GitHub и включите HTTPS после проверки. Проверьте основной адрес и www, если используете оба. Укажите canonical публичной страницы. Для упражнения подойдёт уже выданный адрес GitHub Pages.</p>
+      <p>Решите, должен ли учебный проект индексироваться. Для черновика можно поставить meta robots с noindex. Для боевой страницы проверьте, что запрет снят. noindex управляет индексацией и не закрывает доступ.</p>
+      
+      
+      <ul class="references"><li><a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site">Свой домен в GitHub Pages <span aria-hidden="true">↗</span></a></li></ul>
+      <div class="practice">
+        <h3>Практика</h3><p>Добавьте заголовок, описание, canonical и карточку ссылки. Проверьте их на опубликованной странице.</p>
+        <h3>Самопроверка</h3><p>По заголовку вкладки и карточке ссылки понятно, куда попадёт пользователь. Основной URL работает по HTTPS.</p>
+      </div>
+      <button class="button completion" data-complete="4.1" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-2" aria-labelledby="title-2">
+      <p class="lesson-meta">Урок 14 <span aria-hidden="true">/</span> 55 мин</p>
+      <h2 id="title-2">Ускорить загрузку и проверить доступность</h2>
+      <p>Измерьте публичную страницу в PageSpeed Insights для мобильных. Сохраните дату и результат как отправную точку. У нового сайта полевых данных может ещё не быть. Сравнивайте прогоны в похожих условиях и смотрите, с каким элементом связана самая заметная проблема.</p>
+      <p>Частые улучшения: уменьшить вес главного изображения, задать изображениям размеры, убрать неиспользуемый скрипт и сократить число загружаемых начертаний шрифта. Замерьте эффект после каждой существенной правки.</p>
+      <p>Отдельно вручную проверьте порядок фокуса, подписи полей, контраст, увеличение текста и понятность ошибок. Автоматический отчёт помогает найти часть проблем. Клавиатурный сценарий нужно пройти самому.</p>
+      
+      
+      <ul class="references"><li><a href="https://pagespeed.web.dev/">PageSpeed Insights <span aria-hidden="true">↗</span></a></li></ul>
+      <div class="practice">
+        <h3>Практика</h3><p>Исправьте самую заметную проблему, сохраните замеры до и после и запишите одно наблюдение по доступности.</p>
+        <h3>Самопроверка</h3><p>Есть понятное объяснение изменения и проверка, что визуальный результат и форма работают после оптимизации.</p>
+      </div>
+      <button class="button completion" data-complete="4.2" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-3" aria-labelledby="title-3">
+      <p class="lesson-meta">Урок 15 <span aria-hidden="true">/</span> 50 мин</p>
+      <h2 id="title-3">Добавить событие и оценить библиотеку</h2>
+      <p>Различайте намерение и результат. Переход к форме можно назвать application_open, а успешную отправку — application_success. Второе событие вызывайте только после принятого ответа API. Проверьте запросы аналитики в отладчике и не передавайте имена, контакты и содержимое полей.</p>
+      <p>Перед добавлением библиотеки попросите агента сравнить два способа решения одной задачи. Для одной анимации обычно хватает CSS. Для готового календаря может пригодиться библиотека с клавиатурным управлением. Сверьте пример с документацией, проверьте лицензию, вес и точный способ подключения версии.</p>
+      <p>Если библиотека ломается, основная задача посетителя должна оставаться доступной. Для необязательного скрипта аналитики проверьте работу сайта с заблокированным запросом.</p>
+      
+      
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Подключите или отладьте события с заглушкой через console.log. Сравните встроенную возможность браузера и одну библиотеку для необязательной функции.</p>
+        <h3>Самопроверка</h3><p>Успешная отправка даёт одно событие с техническим именем без данных формы. При сбое аналитики форма работает.</p>
+      </div>
+      <button class="button completion" data-complete="4.3" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-4" aria-labelledby="title-4">
+      <p class="lesson-meta">Урок 16 <span aria-hidden="true">/</span> 45 мин</p>
+      <h2 id="title-4">Собрать итоговый кейс и передать проект</h2>
+      <p>Сделайте короткий кейс: задача, аудитория, три первых направления, аргумент выбора и итоговая публичная ссылка. Покажите один пример решения, которое изменилось после проверки на телефоне или с пользователем.</p>
+      <p>Подготовьте памятку для владельца: где править тексты и фото, где искать заявку, куда смотреть при сбое, как обновлять сайт и кто управляет доменом. Свяжите памятку с release.md и README.</p>
+      <p>Проведите самопроверку. Пройдите бриф, визуальную иерархию, адаптив, путь формы, метаданные и выпуск. Для каждого спорного пункта запишите наблюдаемый факт и ближайшую правку.</p>
+      
+      <div class="snippet">
+    <div class="snippet-head"><strong>Промпт для агента</strong><button class="copy" type="button" data-copy hidden>Копировать</button></div>
+    <pre tabindex="0"><code>Проведи финальную ревизию по brief.md и release.md. Для каждого пункта укажи, что проверено, как повторить проверку и какие вопросы открыты. Отдельно оцени мобильный экран и ошибки формы. Сначала перечисли результаты, правки пока не делай.</code></pre>
+    <span class="copy-status" role="status"></span>
+  </div>
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Подготовьте ссылку, два скриншота, список принятых решений и памятку. Попросите человека без контекста пройти сценарий.</p>
+        <h3>Самопроверка</h3><p>Можно открыть сайт, понять предложение и пройти заявку или явно обозначенное демо. Владелец понимает, как обновить контент.</p>
+      </div>
+      <button class="button completion" data-complete="4.4" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+      <div class="week-end">
+        <h2>Результат недели</h2><p>Готовый кейс с публичным URL, результатами проверок и инструкцией для владельца.</p>
+        <a class="button primary" href="index.html#program">Вернуться к программе <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+    <small>Самостоятельный практикум по созданию сайтов с ИИ</small>
+  </footer>
+</body>
+</html>

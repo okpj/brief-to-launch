@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Добавьте удобное редактирование контента и пройдите полный путь тестовой заявки. Серверную часть держите отдельно от публичного статического сайта.">
+  <meta name="theme-color" content="#111019">
+  <title>Контент и заявки — Бриф / Релиз</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="course.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header class="topbar">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+      <nav class="head-links" aria-label="Основная навигация">
+        <a href="index.html#program">Программа</a>
+        <a href="index.html#project">Проект</a>
+      </nav>
+      <a class="head-action" href="week-1.html#lesson-1">К урокам <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="content">
+  <section class="wrap week-hero">
+    <a class="back-link" href="index.html#program"><span aria-hidden="true">←</span> Вся программа</a>
+    <p class="eyebrow"><span aria-hidden="true"></span> Неделя 02 / 04</p>
+    <h1>Контент и заявки</h1>
+    <p class="hero-lead">Добавьте удобное редактирование контента и пройдите полный путь тестовой заявки. Серверную часть держите отдельно от публичного статического сайта.</p>
+    <nav class="week-tabs" aria-label="Недели курса"><a href="week-1.html">Неделя 1</a><a href="week-2.html" aria-current="page">Неделя 2</a><a href="week-3.html">Неделя 3</a><a href="week-4.html">Неделя 4</a></nav>
+  </section>
+  <div class="wrap lesson-layout">
+    <aside class="lesson-sidebar">
+      <nav aria-label="Уроки недели">
+        <h2>Уроки недели</h2>
+        <ol><li><a href="#lesson-1">Графика, анимация и сверка в Figma</a></li><li><a href="#lesson-2">Выбрать CMS и описать данные</a></li><li><a href="#lesson-3">Связать форму с сервером и хранилищем</a></li><li><a href="#lesson-4">Настроить уведомление в Telegram</a></li></ol>
+      </nav>
+    </aside>
+    <section class="lesson-flow" aria-label="Материалы недели">
+      <article class="lesson" id="lesson-1" aria-labelledby="title-1">
+      <p class="lesson-meta">Урок 05 <span aria-hidden="true">/</span> 45 мин</p>
+      <h2 id="title-1">Графика, анимация и сверка в Figma</h2>
+      <p>Настройте размеры изображений под место использования. Для фото первого экрана подготовьте два размера, проверьте кадрирование и добавьте осмысленный alt там, где изображение несёт информацию. Декоративному фону текстовое описание не требуется. Для изображений ниже первого экрана можно включить loading=&quot;lazy&quot;.</p>
+      <p>Чтобы обсуждать результат в Figma, снимите скриншоты двух ширин и перенесите их во фреймы. Если нужен редактируемый импорт, испытайте HTML-to-Figma плагин на одном блоке. Сверьте шрифты, вложенность и компоненты. Скриншот годится для комментариев, а импорт обычно требует ручной правки.</p>
+      <p>Проверьте анимацию в обычном режиме и с уменьшенным движением. Состояние отправки формы должно оставаться понятным, даже если анимации отключены.</p>
+      
+      
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Подготовьте набор фотографий, заведите во Figma мобильный и десктопный фреймы и оставьте на них три конкретных замечания.</p>
+        <h3>Самопроверка</h3><p>Смысл страницы сохраняется при отключённой анимации. Содержание совпадает на обоих фреймах.</p>
+      </div>
+      <button class="button completion" data-complete="2.1" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-2" aria-labelledby="title-2">
+      <p class="lesson-meta">Урок 06 <span aria-hidden="true">/</span> 50 мин</p>
+      <h2 id="title-2">Выбрать CMS и описать данные</h2>
+      <p>Определите, что редактор меняет сам. Для «Глины» это расписание, краткое описание, фото и FAQ. При редких правках разработчиком хватит файла данных в Git. Если расписание ведёт администратор, добавьте CMS с редактором, черновиком и публикацией.</p>
+      <p>Создайте модель занятия с title, summary, durationMinutes, image и visibility. Для расписания храните время с указанием часового пояса. Сформулируйте поведение, если записей нет. Например, показать предложение уточнить ближайшую дату через форму.</p>
+      <p>В учебном варианте можно подключить Directus к Postgres по Docker Compose. Возьмите compose из официального примера Directus, закрепите версию образа и используйте именованный том для Postgres. В админке создайте коллекции workshops и faqs. Выдайте публичной роли только чтение опубликованных полей. Учётные данные администратора остаются в локальном окружении.</p>
+      
+      
+      <ul class="references"><li><a href="https://directus.com/docs/self-hosting/deploying#docker-compose-examples">Примеры Docker Compose с Postgres <span aria-hidden="true">↗</span></a></li></ul>
+      <div class="practice">
+        <h3>Практика</h3><p>Создайте две записи, одну скрытую. Прочитайте коллекцию через API сайта или подготовьте экспорт опубликованных данных в JSON.</p>
+        <h3>Самопроверка</h3><p>Посетитель видит одну опубликованную запись. Редактор может поменять описание без правки HTML. Запись переживает перезапуск контейнеров.</p>
+      </div>
+      <button class="button completion" data-complete="2.2" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-3" aria-labelledby="title-3">
+      <p class="lesson-meta">Урок 07 <span aria-hidden="true">/</span> 75 мин</p>
+      <h2 id="title-3">Связать форму с сервером и хранилищем</h2>
+      <p>Разметьте форму с полями name и contact, видимыми подписями и общей областью статуса. В браузере проверяйте удобные ограничения, а на сервере повторите обязательные проверки. Локально используйте вымышленные контакты.</p>
+      <p>Реализуйте отдельный POST /api/leads. Учебный вариант — небольшой Node.js-сервис с Express и драйвером pg. Храните заявки в таблице leads с id, name, contact, created_at и notification_status. Используйте параметризованную вставку. Сначала сохраняйте запись, затем подтверждайте приём. Скрывайте техническую ошибку от посетителя и сохраняйте контакт в форме, чтобы можно было повторить попытку.</p>
+      <p>Обновляйте состояние формы по результату HTTP-запроса. На время отправки блокируйте повторное нажатие. Если повтор POST после обрыва недопустим, формируйте идентификатор попытки на клиенте и добавьте на сервере уникальность для этого идентификатора.</p>
+      <div class="snippet">
+    <div class="snippet-head"><strong>Контракт между страницей и API</strong><button class="copy" type="button" data-copy hidden>Копировать</button></div>
+    <pre tabindex="0"><code>POST /api/leads
+Content-Type: application/json
+
+{&quot;name&quot;:&quot;Тест&quot;,&quot;contact&quot;:&quot;tester@example.com&quot;}
+
+201  {&quot;id&quot;:&quot;…&quot;,&quot;status&quot;:&quot;accepted&quot;}
+400  {&quot;message&quot;:&quot;Проверьте имя и контакт&quot;}
+500  {&quot;message&quot;:&quot;Сервис временно недоступен&quot;}</code></pre>
+    <span class="copy-status" role="status"></span>
+  </div>
+      <div class="snippet">
+    <div class="snippet-head"><strong>Промпт для агента</strong><button class="copy" type="button" data-copy hidden>Копировать</button></div>
+    <pre tabindex="0"><code>Сначала опиши план реализации POST /api/leads на Express и Postgres по контракту. Затем реализуй обработчик с ограничением длины полей, параметризованной записью, настройкой подключения через переменные окружения и понятным ответом. Добавь состояния отправки и ошибки в существующую форму. Покажи, как вручную проверить успешный и ошибочный сценарии.</code></pre>
+    <span class="copy-status" role="status"></span>
+  </div>
+      
+      <div class="practice">
+        <h3>Практика</h3><p>Отправьте корректную и пустую формы. Затем отключите локальный API и проверьте поведение при сетевой ошибке.</p>
+        <h3>Самопроверка</h3><p>Успех появляется только после ответа сервера. Корректная запись найдена в базе, пустая не сохранена, после сетевой ошибки введённый текст остался.</p>
+      </div>
+      <button class="button completion" data-complete="2.3" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+<article class="lesson" id="lesson-4" aria-labelledby="title-4">
+      <p class="lesson-meta">Урок 08 <span aria-hidden="true">/</span> 50 мин</p>
+      <h2 id="title-4">Настроить уведомление в Telegram</h2>
+      <p>Создайте учебного бота через BotFather, откройте с ним диалог и нажмите Start. Токен храните в переменной окружения серверного сервиса. Для получения идентификатора чата используйте метод getUpdates после отправки тестового сообщения. Не добавляйте токен в клиентский код, журналы или команды, которые попадут в историю.</p>
+      <p>После записи заявки вызовите sendMessage на сервере. Для учебного проекта достаточно уведомления с номером заявки без контакта. Храните статус отправки отдельно. Если API Telegram недоступен, запись остаётся в базе, а сбой виден администратору и возможен повтор уведомления.</p>
+      <p>Заранее решите, где хостится API. На GitHub Pages можно открыть статическую версию, а форма с реальной отправкой обращается к отдельному HTTPS-бэкенду. Ограничение происхождения запроса через CORS дополняет серверную валидацию и ограничение частоты.</p>
+      
+      
+      <ul class="references"><li><a href="https://core.telegram.org/bots/api#sendmessage">Telegram Bot API <span aria-hidden="true">↗</span></a></li></ul>
+      <div class="practice">
+        <h3>Практика</h3><p>Отправьте одну вымышленную заявку. Сверьте ID в базе и сообщении. Затем подставьте неверный chat ID в локальном окружении.</p>
+        <h3>Самопроверка</h3><p>При ошибке уведомления заявка всё равно хранится с понятным статусом. В браузер не передаются секреты.</p>
+      </div>
+      <button class="button completion" data-complete="2.4" aria-pressed="false" type="button" hidden>Отметить пройденным</button>
+    </article>
+      <div class="week-end">
+        <h2>Результат недели</h2><p>Управляемый контент, форма со всеми состояниями и подтверждённая доставка тестовой заявки.</p>
+        <a class="button primary" href="week-3.html">Следующая неделя <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </div></main>
+  <footer class="wrap footer">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span> Бриф / Релиз</a>
+    <small>Самостоятельный практикум по созданию сайтов с ИИ</small>
+  </footer>
+</body>
+</html>
